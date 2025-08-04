@@ -80,7 +80,7 @@ export default function Footer() {
               © 2024 Period Tracker Flow. All rights reserved.
             </p>
             <p className="text-gray-500 text-sm mt-2 md:mt-0">
-              Made with ❤️ for women's health
+              Made with ❤️ for women&apos;s health
             </p>
           </div>
         </div>

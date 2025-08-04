@@ -45,7 +45,7 @@ export default function Terms() {
               <section className="mb-8">
                 <h2 className="text-2xl font-semibold text-gray-900 mb-4">Disclaimer</h2>
                 <p className="text-gray-600 mb-4">
-                  Period Tracker is provided "as is" without any warranties, expressed or implied. We do not guarantee that the app will be uninterrupted or error-free.
+                  Period Tracker is provided &quot;as is&quot; without any warranties, expressed or implied. We do not guarantee that the app will be uninterrupted or error-free.
                 </p>
               </section>
 
