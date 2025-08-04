@@ -29,7 +29,7 @@ export default function Header() {
             <Link href="/terms" className="text-gray-600 hover:text-primary-600 transition-colors duration-200">
               Terms
             </Link>
-            <Link href="mailto:period.trackerflow@gmail.com" className="text-gray-600 hover:text-primary-600 transition-colors duration-200">
+            <Link href="/support" className="text-gray-600 hover:text-primary-600 transition-colors duration-200">
               Support
             </Link>
           </nav>
@@ -75,7 +75,7 @@ export default function Header() {
                 Terms
               </Link>
               <Link
-                href="mailto:period.trackerflow@gmail.com"
+                href="/support"
                 className="block px-3 py-2 text-gray-600 hover:text-primary-600 hover:bg-gray-50 rounded-md transition-colors duration-200"
                 onClick={() => setIsMenuOpen(false)}
               >
